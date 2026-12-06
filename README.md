@@ -2,9 +2,12 @@
 
 Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합니다. 비욘드알에서 선임연구원·팀장으로 View R의 Unity 클라이언트를 개발하고, 고객 프로젝트의 요구사항과 구현 일정, 기기 검증을 조율합니다.
 
-[포트폴리오](https://taekyongportfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/taek2/) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
+**[포트폴리오 ↗](https://taekyongportfolio.web.app/)** · [LinkedIn](https://www.linkedin.com/in/taek2/) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
 
-[대표 프로젝트](#user-content-대표-프로젝트) · [회사별 경력](#user-content-회사별-경력) · [프로젝트 상세](#user-content-프로젝트-상세) · [공개 코드](#user-content-공개-코드)
+🔷 [대표 프로젝트](#user-content-대표-프로젝트) · 💼 [회사별 경력](#user-content-회사별-경력)  
+📂 [프로젝트 상세](#user-content-프로젝트-상세) · 💻 [공개 코드](#user-content-공개-코드)
+
+---
 
 ## 핵심 역량
 
@@ -103,7 +106,7 @@ View R은 설계자가 CAD 파일과 문서를 등록하고, 변환된 3D 모델
 ## 학력 및 졸업 프로젝트
 
 - **한양대학교 ERICA** 제조인공지능학과 석사과정 · 2026.03–현재
-- **국립한밭대학교** 정보통신공학과 졸업 · [Kinect 전신 동작으로 조종하는 윙슈트 플라잉 게임](https://taekyongportfolio.web.app/#wingsuit) 제작 · 2017년 10월 국립한밭대학교 졸업작품 전시회 **은상**
+- **국립한밭대학교** 정보통신공학과 졸업 · [Kinect 전신 동작으로 조종하는 윙슈트 플라잉 게임](https://taekyongportfolio.web.app/#wingsuit) 제작 · 2017년 10월 국립한밭대학교 졸업작품 전시회 🥈 **은상**
 - **충북도립대학교** 컴퓨터정보과 졸업
 
 ## 공개 코드
