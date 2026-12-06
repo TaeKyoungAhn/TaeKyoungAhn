@@ -2,6 +2,8 @@
 
 Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합니다. 비욘드알에서 선임연구원·팀장으로 View R의 Unity 클라이언트를 개발하고, 고객 프로젝트의 요구사항과 구현 일정, 기기 검증을 조율합니다.
 
+![Unity](https://img.shields.io/badge/Unity-222C37?style=flat&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat)
+
 **[포트폴리오 ↗](https://taekyongportfolio.web.app/)** · [LinkedIn](https://www.linkedin.com/in/taek2/) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
 
 🔷 [대표 프로젝트](#user-content-대표-프로젝트) · 💼 [회사별 경력](#user-content-회사별-경력)  
@@ -18,6 +20,8 @@ Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합�
 ## 대표 프로젝트
 
 ### View R · 산업용 XR 설계 검토
+
+[![View R 공식 제품 데모에서 차량 3D 모델을 검토하는 XR 화면](https://taekyongportfolio.web.app/portfolio-share.jpg)](https://taekyongportfolio.web.app/#viewr)
 
 View R은 설계자가 CAD 파일과 문서를 등록하고, 변환된 3D 모델을 웹과 Apple Vision Pro에서 열어 검토하는 서비스입니다.
 
