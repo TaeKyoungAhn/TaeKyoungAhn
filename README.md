@@ -2,7 +2,7 @@
 
 Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합니다. 비욘드알에서 선임연구원·팀장으로 View R의 Unity 클라이언트를 개발하고, 고객 프로젝트의 요구사항과 구현 일정, 기기 검증을 조율합니다.
 
-![Unity](https://img.shields.io/badge/Unity-222C37?style=flat&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat)
+![Unity](https://img.shields.io/badge/Unity-222C37?style=flat&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?style=flat&logo=unrealengine&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 **[포트폴리오 ↗](https://taekyongportfolio.web.app/)** · [LinkedIn](https://www.linkedin.com/in/taek2/) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
 
