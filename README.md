@@ -4,7 +4,7 @@ Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합�
 
 [포트폴리오](https://taekyongportfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/taek2/) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
 
-[대표 프로젝트](#대표-프로젝트) · [회사별 경력](#회사별-경력) · [프로젝트 상세](#프로젝트-상세) · [공개 코드](#공개-코드)
+[대표 프로젝트](#user-content-대표-프로젝트) · [회사별 경력](#user-content-회사별-경력) · [프로젝트 상세](#user-content-프로젝트-상세) · [공개 코드](#user-content-공개-코드)
 
 ## 핵심 역량
 
