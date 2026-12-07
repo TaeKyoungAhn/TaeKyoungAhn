@@ -1,11 +1,11 @@
 # 안태경 | 산업용 XR 개발자
 
-Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합니다. 비욘드알에서 선임연구원·팀장으로 View R의 Unity 클라이언트를 개발하고, 고객 프로젝트의 요구사항과 구현 일정, 기기 검증을 조율합니다.
+Unity와 C#으로 산업용 XR 클라이언트와 디지털 트윈을 개발합니다. 비욘드알에서 선임연구원·팀장으로 View R의 Unity 클라이언트를 개발하고, 고객 프로젝트의 요구사항과 구현 일정, 기기 검증을 조율합니다. Notion의 업무 기준을 읽고 MCP로 사내 도구를 호출한 뒤 결과를 검증하는 AI 업무 시스템도 구축했습니다.
 
 ![Unity](https://img.shields.io/badge/Unity-222C37?style=flat&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)  
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?style=flat&logo=unrealengine&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-**[포트폴리오 ↗](https://taekyongportfolio.web.app/)** · [LinkedIn](https://www.linkedin.com/in/taek2/) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
+**[포트폴리오 ↗](https://taekyongportfolio.web.app/)** · [LinkedIn](https://www.linkedin.com/in/taek2/) · [노션](https://puzzling-yumberry-9c7.notion.site/18d7192786f245a0935767a6d5005e80) · [기술 블로그](https://tkablog.tistory.com/) · [문의](https://taekyongportfolio.web.app/#contact)
 
 🔷 [대표 프로젝트](#user-content-대표-프로젝트) · 💼 [회사별 경력](#user-content-회사별-경력)  
 📂 [프로젝트 상세](#user-content-프로젝트-상세) · 💻 [공개 코드](#user-content-공개-코드)
@@ -44,11 +44,11 @@ View R은 설계자가 CAD 파일과 문서를 등록하고, 변환된 3D 모델
 
 - **비욘드알 · 선임연구원 / 팀장**  
   2024.09–현재  
-  View R Unity 클라이언트와 XR 설계 검증, 고객 프로젝트 조율, 사내 운영 도구 개발
+  View R Unity 클라이언트와 XR 설계 검증, 고객 프로젝트 조율, 사내 운영 도구 및 AI 업무 시스템 개발
 - **가온그룹 · 매니저**  
-  2022.02–2024.05  
+  2022.02 입사  
   올림픽 AR 내비게이션, 선박 충돌 위험 시각화, 셋톱박스용 멀티플레이
-- **유토비즈 · 대리**  
+- **유토비즈 · 대리 / 개발팀 리더**  
   2020.05–2022.01  
   다자간 VR 훈련, 스마트팩토리 디지털 트윈, Unity 공통 개발 도구
 - **부품디비 · 사원**  
@@ -99,6 +99,7 @@ View R은 설계자가 CAD 파일과 문서를 등록하고, 변환된 3D 모델
 | XR · 3D | Apple Vision Pro, AR Foundation, 공간 UI, CAD·BIM 메시·재질·메타데이터 검증 |
 | 실시간 네트워크 | TCP·UDP 소켓, 이벤트 송수신, 동작과 다중 사용자 상태 동기화 |
 | 도구 제작과 배포 | Python, PyQt5·PySide6, WPF, JavaScript, Firebase Hosting |
+| AI 업무 자동화 | Notion 업무 기준 조회, MCP 도구 연동, 완료 기준 검증 |
 | 형상 관리와 협업 | Git·SVN·Bitbucket, GitLab·Redmine 연동 환경 구성, Jira·Confluence 도입 TF 참여 |
 
 ## 연구 및 기술 활동
@@ -110,9 +111,10 @@ View R은 설계자가 CAD 파일과 문서를 등록하고, 변환된 3D 모델
 
 ## 학력 및 졸업 프로젝트
 
-- **한양대학교 ERICA** 제조인공지능학과 석사과정 · 2026.03–현재
+- **한양대학교 ERICA** 제조인공지능학과 석사과정 · 재학 중
 - **국립한밭대학교** 정보통신공학과 졸업 · [Kinect 전신 동작으로 조종하는 윙슈트 플라잉 게임](https://taekyongportfolio.web.app/#wingsuit) 제작 · 2017년 10월 국립한밭대학교 졸업작품 전시회 🥈 **은상**
-- **충북도립대학교** 컴퓨터정보과 졸업
+- **충북도립대학교** 컴퓨터정보과 전문학사 · 2010.03–2014.02
+- **명신고등학교** 인문계열 졸업 · 2007.03–2010.02
 
 ## 공개 코드
 
